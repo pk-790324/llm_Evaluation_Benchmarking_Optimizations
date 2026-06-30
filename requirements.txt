@@ -1,0 +1,17 @@
+pywin32
+langchain
+langchain-community
+langgraph
+ollama
+langchain-ollama
+langchain-huggingface
+ddgs
+pandas 
+numpy 
+scikit-learn
+matplotlib
+seaborn
+gradio
+pypdf
+PyPDF2
+tiktoken
