@@ -15,3 +15,4 @@ gradio
 pypdf
 PyPDF2
 tiktoken
+rouge_score
